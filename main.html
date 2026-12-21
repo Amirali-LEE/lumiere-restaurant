@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover LUMIÈRE, a fine dining experience featuring creative cuisine, carefully selected ingredients, signature dishes, and warm hospitality."
+    />
+
+    <meta name="theme-color" content="#1d1c1b" />
+
+    <meta name="robots" content="index, follow" />
+
+    <title>LUMIÈRE | Fine Dining & Signature Cuisine</title>
+
+    <!-- Load fonts efficiently -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@400;500;600;700&family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="/style copy.css" />
+
+    <!-- Main JavaScript -->
+    <script src="javascript.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <a href="#home" id="title-webpage" aria-label="LUMIÈRE home"> LUMIÈRE </a>
+
+      <nav aria-label="Main navigation">
+        <button class="Menu-elmnt" type="button" data-target="home">
+          Home
+        </button>
+
+        <button class="Menu-elmnt" type="button" data-target="menu">
+          Menu
+        </button>
+
+        <button class="Menu-elmnt" type="button" data-target="about">
+          About
+        </button>
+      </nav>
+
+      <button class="Reserve-btn" type="button" data-target="contact">
+        Reserve
+      </button>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="hero-subtitle">AN EXCEPTIONAL DINING EXPERIENCE</p>
+
+          <h1 id="hero-title">Exceptional Food for Memorable Moments</h1>
+
+          <p class="hero-text">
+            Discover thoughtfully crafted dishes, carefully selected
+            ingredients, and an unforgettable dining experience.
+          </p>
+
+          <div class="Hero-btn">
+            <a class="Hero-links-menu" href="#menu"> Explore Our Menu </a>
+
+            <a class="Hero-links-reserve" href="#contact"> Reserve a Table </a>
+          </div>
+
+          <p class="hero-status">
+            <span aria-hidden="true">●</span>
+            Accepting Reservations
+          </p>
+        </div>
+      </section>
+
+      <!-- Menu Section -->
+      <section id="menu" aria-labelledby="menu-title-main">
+        <div class="Menu-title">
+          <p id="menu-title-sup">DISCOVER OUR MENU</p>
+
+          <h2 id="menu-title-main">Signature Dishes</h2>
+        </div>
+
+        <div class="menu-item">
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-salmon-img.png"
+                alt="Grilled salmon served with seasonal vegetables"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Grilled Salmon</h3>
+
+            <p>Fresh salmon prepared with herbs and seasonal ingredients.</p>
+
+            <span>€24</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-pasta-img.png"
+                alt="Creamy Alfredo pasta garnished with herbs"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Alfredo Pasta</h3>
+
+            <p>
+              Creamy pasta with a rich sauce and carefully selected ingredients.
+            </p>
+
+            <span>€19</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-ribeye-steak-img.png"
+                alt="Ribeye steak prepared with herbs and seasoning"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Ribeye Steak</h3>
+
+            <p>
+              A tender steak prepared to highlight its rich, natural flavor.
+            </p>
+
+            <span>€32</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-cake-img.png"
+                alt="Chocolate lava cake served as a dessert"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Chocolate Lava Cake</h3>
+
+            <p>A rich chocolate dessert with a soft, molten center.</p>
+
+            <span>€12</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" aria-labelledby="about-title">
+        <div class="about-img">
+          <img
+            class="about-img-pic"
+            src="/asesst/about-img.png"
+            alt="Elegant restaurant interior with a warm dining atmosphere"
+            width="800"
+            height="600"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-descibe">
+          <span>ABOUT LUMIÈRE</span>
+
+          <h2 class="about-title" id="about-title">
+            A Story of Passion and Great Taste
+          </h2>
+
+          <p class="about-p">
+            LUMIÈRE was created around a passion for exceptional food and
+            memorable dining experiences. Our concept brings together seasonal
+            ingredients, creative cuisine, and warm hospitality to make every
+            visit special.
+          </p>
+        </div>
+
+        <div class="about-stutes">
+          <div>
+            <i class="fa-solid fa-award" aria-hidden="true"></i>
+            <p>8+ Years of Experience</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+            <p>150+ Signature Dishes</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <p>12K+ Happy Guests</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chef Section -->
+      <section id="chef" aria-labelledby="chef-title">
+        <div class="chef-div-img">
+          <img
+            src="/asesst/chef-img.png"
+            alt="Chef preparing a dish in a professional kitchen"
+            width="900"
+            height="1100"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="chef-div-describe">
+          <span>MEET OUR CHEF</span>
+
+          <h2 id="chef-title">The Art of Culinary Excellence</h2>
+
+          <p>
+            Great cuisine begins with passion, quality ingredients, and
+            attention to detail. Our culinary philosophy focuses on thoughtful
+            preparation, balanced flavors, and dishes created to make every
+            dining experience memorable.
+          </p>
+
+          <blockquote> 
+            "Great food is an expression of passion, crafted with care and
+            served with love."
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Reserve Your Table</h2>
+
+        <p>Get in touch with us to plan your dining experience.</p>
+
+        <!-- Add real contact details or a reservation form here. -->
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="current-year">2026</span> LUMIÈRE. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>

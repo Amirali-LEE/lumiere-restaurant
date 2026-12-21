@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover LUMIÈRE, a fine dining experience featuring creative cuisine, carefully selected ingredients, signature dishes, and warm hospitality."
+    />
+
+    <meta name="theme-color" content="#1d1c1b" />
+
+    <meta name="robots" content="index, follow" />
+
+    <title>LUMIÈRE | Fine Dining & Signature Cuisine</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@400;500;600;700&family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="javascript.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <a href="index.html" id="title-webpage" aria-label="LUMIÈRE home">
+        LUMIÈRE
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="home"
+          aria-label="Home"
+        >
+          <i class="fa-solid fa-house" aria-hidden="true"></i>
+          <span>Home</span>
+        </button>
+
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="menu"
+          aria-label="Suggest"
+        >
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
+          <span>Suggest</span>
+        </button>
+
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="about"
+          aria-label="About"
+        >
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>About</span>
+        </button>
+
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="chef"
+          aria-label="Chef"
+        >
+          <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+          <span>Chef</span>
+        </button>
+
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="explore-menu"
+          aria-label="Menu"
+        >
+          <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+          <span>Menu</span>
+        </button>
+
+        <button
+          class="Menu-elmnt"
+          type="button"
+          data-target="footer"
+          aria-label="Contact"
+        >
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <span>Contact</span>
+        </button>
+      </nav>
+
+      <button
+        class="Reserve-btn"
+        type="button"
+        data-target="contact"
+        aria-label="Reserve a table"
+      >
+        <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+        <span>Reserve</span>
+      </button>
+
+      <nav class="section-dots" aria-label="Page sections">
+        <a
+          href="#home"
+          class="section-dot active"
+          aria-label="Home"
+          aria-current="location"
+        >
+          <span class="section-dot-title">Home</span>
+        </a>
+
+        <a href="#menu" class="section-dot" aria-label="Our Menu">
+          <span class="section-dot-title">Our Menu</span>
+        </a>
+
+        <a href="#about" class="section-dot" aria-label="About Us">
+          <span class="section-dot-title">About Us</span>
+        </a>
+
+        <a href="#chef" class="section-dot" aria-label="Our Chef">
+          <span class="section-dot-title">Our Chef</span>
+        </a>
+
+        <a href="#footer" class="section-dot" aria-label="Contact">
+          <span class="section-dot-title">Contact</span>
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="hero-subtitle">AN EXCEPTIONAL DINING EXPERIENCE</p>
+
+          <h1 id="hero-title">Exceptional Food for Memorable Moments</h1>
+
+          <p class="hero-text">
+            Discover thoughtfully crafted dishes, carefully selected
+            ingredients, and an unforgettable dining experience.
+          </p>
+
+          <div class="Hero-btn">
+            <a class="Hero-links-menu" href="#menu"> Explore Our Menu </a>
+
+            <a class="Hero-links-reserve" href="#contact"> Reserve a Table </a>
+          </div>
+
+          <p class="hero-status">
+            <span aria-hidden="true">●</span>
+            Accepting Reservations
+          </p>
+        </div>
+      </section>
+
+      <section id="menu" aria-labelledby="menu-title-main">
+        <div class="Menu-title">
+          <p id="menu-title-sup">DISCOVER OUR MENU</p>
+
+          <h2 id="menu-title-main">Signature Dishes</h2>
+        </div>
+
+        <div class="menu-item">
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-salmon-img.webp"
+                alt="Grilled salmon served with seasonal vegetables"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Grilled Salmon</h3>
+
+            <p>Fresh salmon prepared with herbs and seasonal ingredients.</p>
+
+            <span>€24</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-pasta-img.webp"
+                alt="Creamy Alfredo pasta garnished with herbs"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Alfredo Pasta</h3>
+
+            <p>
+              Creamy pasta with a rich sauce and carefully selected ingredients.
+            </p>
+
+            <span>€19</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-ribeye-steak-img.webp"
+                alt="Ribeye steak prepared with herbs and seasoning"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Ribeye Steak</h3>
+
+            <p>
+              A tender steak prepared to highlight its rich, natural flavor.
+            </p>
+
+            <span>€32</span>
+          </article>
+
+          <article class="menu-dishes">
+            <div class="menu-img">
+              <img
+                class="menu-imgs"
+                src="/asesst/menu-cake-img.webp"
+                alt="Chocolate lava cake served as a dessert"
+                width="500"
+                height="300"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+
+            <h3>Chocolate Lava Cake</h3>
+
+            <p>A rich chocolate dessert with a soft, molten center.</p>
+
+            <span>€12</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title">
+        <div class="about-img">
+          <img
+            class="about-img-pic"
+            src="/asesst/about-img.webp"
+            alt="Elegant restaurant interior with a warm dining atmosphere"
+            width="800"
+            height="600"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-descibe">
+          <span>ABOUT LUMIÈRE</span>
+
+          <h2 class="about-title" id="about-title">
+            A Story of Passion and Great Taste
+          </h2>
+
+          <p class="about-p">
+            LUMIÈRE was created around a passion for exceptional food and
+            memorable dining experiences. Our concept brings together seasonal
+            ingredients, creative cuisine, and warm hospitality to make every
+            visit special.
+          </p>
+        </div>
+
+        <div class="about-stutes">
+          <div>
+            <i class="fa-solid fa-award" aria-hidden="true"></i>
+            <p>8+ Years of Experience</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+            <p>150+ Signature Dishes</p>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <p>12K+ Happy Guests</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="chef" aria-labelledby="chef-title">
+        <div class="chef-div-img">
+          <img
+            src="/asesst/chef-img.webp"
+            alt="Chef preparing a dish in a professional kitchen"
+            width="900"
+            height="1100"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="chef-div-describe" id="our-chef">
+          <span>MEET OUR CHEF</span>
+
+          <h2 id="chef-title">The Art of Culinary Excellence</h2>
+
+          <p>
+            Great cuisine begins with passion, quality ingredients, and
+            attention to detail. Our culinary philosophy focuses on thoughtful
+            preparation, balanced flavors, and dishes created to make every
+            dining experience memorable.
+          </p>
+
+          <blockquote>
+            "Great food is an expression of passion, crafted with care and
+            served with love."
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="explore-menu">
+        <div class="explore-menu-heading">
+          <div class="explore-menu-title">
+            <span>OUR MENU</span>
+            <h2>Explore Our Menu</h2>
+          </div>
+
+          <div class="menu-categories" aria-label="Filter menu items">
+            <button
+              class="menu-category active"
+              data-category="all"
+              type="button"
+            >
+              All
+            </button>
+            <button
+              class="menu-category"
+              data-category="starters"
+              type="button"
+            >
+              Starters
+            </button>
+            <button
+              class="menu-category"
+              data-category="main-course"
+              type="button"
+            >
+              Main Course
+            </button>
+            <button
+              class="menu-category"
+              data-category="desserts"
+              type="button"
+            >
+              Desserts
+            </button>
+            <button class="menu-category" data-category="drinks" type="button">
+              Drinks
+            </button>
+          </div>
+        </div>
+
+        <div class="explore-menu-container">
+          <article class="explore-menu-dishes" data-category="starters">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-pasta-img.webp"
+                alt="Fresh bruschetta topped with tomatoes and herbs"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Bruschetta</h3>
+              <p>Tomato, basil, olive oil</p>
+              <span class="explore-menu-price">$8</span>
+            </div>
+          </article>
+
+          <article class="explore-menu-dishes" data-category="starters">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-salmon-img.webp"
+                alt="Caesar salad with fresh lettuce, Parmesan and croutons"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Caesar Salad</h3>
+              <p>Romaine, parmesan, croutons</p>
+              <span class="explore-menu-price">$10</span>
+            </div>
+          </article>
+
+          <article class="explore-menu-dishes" data-category="main-course">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-ribeye-steak-img.webp"
+                alt="Chicken Alfredo pasta with creamy sauce"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Chicken Alfredo</h3>
+              <p>Grilled chicken, creamy sauce</p>
+              <span class="explore-menu-price">$18</span>
+            </div>
+          </article>
+
+          <article class="explore-menu-dishes" data-category="desserts">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-cake-img.webp"
+                alt="Classic tiramisu layered with mascarpone and cocoa"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Tiramisu</h3>
+              <p>Mascarpone, coffee, cocoa</p>
+              <span class="explore-menu-price">$8</span>
+            </div>
+          </article>
+
+          <article class="explore-menu-dishes" data-category="drinks">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-cake-img.webp"
+                alt="Espresso martini served in a cocktail glass"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Espresso Martini</h3>
+              <p>Vodka, coffee, espresso</p>
+              <span class="explore-menu-price">$11</span>
+            </div>
+          </article>
+          <article class="explore-menu-dishes" data-category="main-course">
+            <div class="explore-menu-img">
+              <img
+                src="asesst/menu-ribeye-steak-img.webp"
+                alt="Espresso martini served in a cocktail glass"
+                width="300"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="explore-menu-describe">
+              <h3>Salmon</h3>
+              <p>Red wine, grilled salmon, fresh vegetables</p>
+              <span class="explore-menu-price">$11</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="footer-container">
+        <div class="footer-about">
+          <a href="#home" id="footer-title">LUMIÈRE</a>
+
+          <p>
+            An exceptional dining experience, where carefully selected
+            ingredients and creative cuisine come together.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+
+            <a href="#" aria-label="Pinterest">
+              <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#chef">Our Chef</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-hours">
+          <h3>Opening Hours</h3>
+
+          <p>Monday – Friday</p>
+          <span>12:00 PM – 10:00 PM</span>
+
+          <p>Saturday – Sunday</p>
+          <span>1:00 PM – 11:00 PM</span>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Get In Touch</h3>
+
+          <p>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span>123 Restaurant Street, Your City</span>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <a href="tel:+10000000000">+1 (000) 000-0000</a>
+          </p>
+
+          <p>
+            <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:hello@lumiere.example"> hello@lumiere.example </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © <span id="footer-year">2026</span> LUMIÈRE. All rights reserved.
+        </p>
+
+        <a href="#home" class="footer-back-top">
+          Back to top
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
